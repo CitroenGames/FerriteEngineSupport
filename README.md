@@ -2,13 +2,13 @@
 
 This repository is the public place to report bugs in the **Ferrite SDK**. It contains no source code, only the issue tracker and this guide.
 
-[Ferrite](https://ferriteengine.com) is a C++ game engine with an in-engine editor, Schematic visual scripting and C# (.NET 10) gameplay code. It is distributed as a prebuilt SDK. Supported platforms:
+[Ferrite](https://ferriteengine.com) is a C++ game engine with an in-engine editor, Schematic visual scripting and C# (.NET 11) gameplay code. It is distributed as a prebuilt SDK. Supported platforms:
 
 - Windows 11 (x64)
 - Linux, Ubuntu 24.04 or later (x64)
 - macOS on Apple Silicon (M1 and later; Intel Macs are not supported): macOS 26 or later for the editor and SDK tools; games you build run on macOS 14 or later
 
-Graphics backends are DirectX 12, Vulkan and Metal. C# projects need the .NET 10 SDK.
+Graphics backends are DirectX 12, Vulkan and Metal. C# projects need the .NET 11 SDK.
 
 ## Questions or bugs?
 
